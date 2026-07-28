@@ -1,0 +1,11 @@
+Text embeddings are dense numerical vector representations of words,
+sentences, or documents that capture semantic meaning. Sentence transformer
+models, such as all-MiniLM-L6-v2, are trained so that sentences with similar
+meaning are mapped to nearby points in vector space, even if they do not
+share the same words. This property makes embeddings useful for semantic
+search, where a user's natural language question can be matched against a
+large collection of text chunks by comparing vector similarity rather than
+exact keyword overlap. Cosine similarity and inner product are common
+distance metrics used to compare embeddings. When embeddings are normalized
+to unit length, cosine similarity and inner product produce the same
+ranking of results.

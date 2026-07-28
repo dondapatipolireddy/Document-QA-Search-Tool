@@ -1,0 +1,10 @@
+FAISS, developed by Meta AI Research, is a library for efficient similarity
+search and clustering of dense vectors. It supports algorithms that search
+in sets of vectors of any size, up to ones that possibly do not fit in RAM.
+FAISS provides several index types, including flat indexes for exact search,
+IVF (inverted file) indexes for approximate search at scale, and HNSW graphs
+for fast approximate nearest neighbor lookup. FAISS is written in C++ with
+complete wrappers for Python, and it can run on both CPU and GPU. Because it
+is optimized for speed and memory efficiency, FAISS is widely used in
+production recommendation systems, image retrieval systems, and retrieval
+augmented generation pipelines for large language models.
